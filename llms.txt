@@ -1,0 +1,8 @@
+# Reproducible Bug Report
+
+> Build a bug report with numbered steps, expected and actual behavior, and an environment description.
+
+- [Demo](https://skdas20.github.io/reproducible-bug-report/)
+- [Source and setup](https://github.com/skdas20/reproducible-bug-report)
+
+Static browser tool. Node.js 24 builds and tests the site. MIT license.

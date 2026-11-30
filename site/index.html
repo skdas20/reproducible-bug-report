@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Build a bug report with numbered steps, expected and actual behavior, and an environment description."><title>Reproducible Bug Report</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body><main><header><p class="eyebrow">Issue triage</p><h1>Give someone a bug they can reproduce.</h1><p>Build a bug report with numbered steps, expected and actual behavior, and an environment description.</p></header>
+<div class="grid"><section class="panel editor"><h2>Reproduction details</h2><label for="field-0">Environment</label><textarea id="field-0" rows="2" maxlength="24000" aria-describedby="help-0"></textarea><p class="help" id="help-0">Enter the app version, platform, and browser if relevant.</p><label for="field-1">Steps to reproduce</label><textarea id="field-1" rows="5" maxlength="24000" aria-describedby="help-1"></textarea><p class="help" id="help-1">One action per line. Include any sample inputs that are safe to share.</p><label for="field-2">Expected behavior</label><textarea id="field-2" rows="2" maxlength="24000" aria-describedby="help-2"></textarea><p class="help" id="help-2">What should happen after the last step?</p><label for="field-3">Actual behavior</label><textarea id="field-3" rows="2" maxlength="24000" aria-describedby="help-3"></textarea><p class="help" id="help-3">Describe what happened, including a short error when relevant.</p>
+<div class="actions"><button id="run">Build bug report</button><button id="sample" class="secondary">Load example</button></div></section>
+<section class="panel"><h2>Issue draft</h2><pre id="output">Load the example or enter your own material.</pre>
+<button id="export" disabled>Download Markdown</button></section></div>
+<p role="status" id="status"></p>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/reproducible-bug-report">Built with reproducible-bug-report by skdas20</a></footer>
+</main></body></html>

@@ -1,0 +1,1 @@
+export const sample = ["Demo app 1.2, Firefox", "Open the sample table\nAdd a row with a blank score\nSort by score", "The blank score sorts after numeric values.", "The table shows a blank screen after sorting."];
